@@ -23,7 +23,7 @@ Sorna's states includes the followings:
  * Instance limits such as the memory size, the number of CPU cores, etc.
  * Instance occupation such as the number of allocated cores, etc.
 
-## API keypairs
+## Kernel sessions and API keypairs
 
  * Rate-limit information
  * Key availability
