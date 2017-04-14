@@ -15,6 +15,7 @@ Sorna's states includes the followings:
 
  * The list of docker kernel images
    - Each image has the target hash version for updates
+   - Per-image requirements such as GPU required, compute-intensiveness, etc.
 
 ## Available agent instances
 
