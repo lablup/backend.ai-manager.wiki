@@ -1,5 +1,3 @@
-# State Management
-
 Sorna's states includes the followings:
 
  * Global configurations - etcd
